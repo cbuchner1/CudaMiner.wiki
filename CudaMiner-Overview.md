@@ -4,7 +4,7 @@ CudaMiner is a fork of cgminer, with optimizations specifically for Nvidia-based
 # Supported Crypto Currencies
 
 * scrypt based
-* scrypt-jane based crypto currency support is currently under active development. Follow the thread and the git repo for latest capabibilities.
+* scrypt-jane based crypto currency support is currently under active development. Follow the thread and the git repo for latest capabilities.
 * SHA-256 based crypto currencies are not supported
 
 # Hardware Requirements
