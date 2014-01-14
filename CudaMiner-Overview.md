@@ -23,3 +23,6 @@ Nvidia cuda toolkit 5.0 and 5.5
 
 The psuedo-canonical support thread can be found [here](https://bitcointalk.org/index.php?topic=167229)
 
+[scrypt-jane hardware performance spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0Aj3vcsuY-JFNdERoRWIyOXp3bzg2TWdveWNudWxaVkE&usp=sharing#gid=0)
+
+[scrypt-jane spreadsheet submission form](https://docs.google.com/forms/d/1a7un5pFsmeLoH7AVZJp6FRUS8e3ZrjninwIStWB_gDc/viewform)
