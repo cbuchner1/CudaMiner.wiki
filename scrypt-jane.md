@@ -83,3 +83,4 @@ one of
 -L 3
 -L 4
 
+a few versions of CudaMiner (along with instructions) for Mac OS X users:[mac builds](http://www.johnchapman.net/cudaminer/)
