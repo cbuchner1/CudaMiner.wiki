@@ -1,0 +1,73 @@
+cudaminer is not yet suitable for low Nfactor coins, as the Kekkac part is done on the CPU with unoptimized code
+
+for such coins cgminer for scrypt-jane will beat cudaminer.
+
+This is due to the fact that with scrypt-jane you also need to calculate a KECCAK hash. This is done by the cpu singlethreaded atm.
+I hope in the future there will be an option to offload it to the GPU like the SHA256 hash for scrypt.
+A bit of research on Fermi performance with the new X-perimental kernel (Dave Andersen's work ported over to Fermi)
+
+GTX 560Ti 1280MB: 0.83 kHash/s with -X 8x1    <--- the low VRAM is really hurting
+GT 630 4GB VRAM: 0.72 kHash/s                      <--- low cost, low performance. The RAM doesn't help Wink
+GTX 660 OEM 4GB VRAM: 1.25 kHash/s             <--- that is one strange OEM part, I must say.
+
+The new code is about 50% faster then the existing Fermi kernel for scrypt-jane. But I do get occasional
+validation errors on Fermi + Kepler when I enable -C 1 or -C 2. Strange. Hence avoid Fermi parts like the
+plague if you intend to do scrypt-jane.
+
+In comparison.
+
+A GT 640 (GK107) 4GB at stock clocks will do something in the range of 1.65 kHash/s. This is somewhat less than I expected
+because my GT750M laptop part (same chip) delivers 2.1 kHash/s.
+
+A GT 640 (GK208) 1GB GDDR5 manages to do 1.25 kHash/s with mild overclock. Again the low VRAM is hurting.
+
+I will be getting more Kepler parts for comparison. GTX 650, GTX 650Ti (not the Boost version) with 2GB each.
+Quote from: bathrobehero on January 15, 2014, 01:00:00 PM
+Quote from: cbuchner1 on January 14, 2014, 11:54:28 PM
+A GT 640 (GK107) 4GB at stock clocks will do something in the range of 1.65 kHash/s.
+
+I wonder how this one performs with an N factor of 15.
+
+The best case is that it achieves exactly half the hash rate as with N=14. Why? because for N=15 it's exactly twice the amount of work. This will affect CPUs likewise.
+
+The usual case for most GPU models will be that the performance degrades by more than half, because the occupancy of the CUDA cores goes down (too many cores for fewer hashes to be computed simultaneously given the given available memory). Cards with 1GB and 2GB will be hit the hardest...
+
+Cards with 4GB should barely see an impact for N = 14 --> 15
+
+For cards with lots spare GPU cores (say, a GTX 780 or better) we can cut memory requirements in half and increase compute requirements instead (LOOKUP_GAP). It's on my TODO list.
+
+Noob question but what is the utility of the -b option and what is mean ?
+
+With my GTX 770 4Gb, it is necessary to use the -b option, and if yes, how can i know what is the best value
+
+
+The best (in terms of fastest) is to use the same value as N. N is currently 32768 for Yacoin. Let me explain what is going on:
+
+scrypt-jane is running a for loop like this (which will take a loong time to complete, in the order of quarter to half a second. The GPU is fully unresponsive during that time.
+
+   for (i=0; i < 32768; ++i) { do a lot of work and memory access }  // run once
+
+-b 1024 instead runs 32 shorter for loops like this, with small pauses inbetween when interactive mode is enabled. This is the same workload as regular scrypt hashing per loop. This is why I made this the default.
+
+   for (i=0; i < 1024; ++i) { do a lot of work and memory access }  // run 32 times
+
+-b 4096 runs 8 for loops like this, which is an OK intermediate between the two extremes. This might be a good compromise for display smoothness (if you're not planning on watching movies that is).
+
+   for (i=0; i < 4096; ++i) { do a lot of work and memory access }  // run 8 times
+
+
+In the future, interactive mode may auto-determine the batch size to hit a desired target frame rate _exactly_.
+
+Christian
+
+[google doc spreadsheet hardware comparison](https://docs.google.com/spreadsheet/ccc?key=0Aj3vcsuY-JFNdERoRWIyOXp3bzg2TWdveWNudWxaVkE&usp=sharing#gid=0)
+
+[spreadsheet submission form](https://docs.google.com/forms/d/1a7un5pFsmeLoH7AVZJp6FRUS8e3ZrjninwIStWB_gDc/viewform)
+
+places to trade:
+
+bter.com
+
+a GT640 with 4GB does 1.80 khash/s using K4x12, interactive: 0, tex-cache: 2D, single-alloc: 1
+
+
