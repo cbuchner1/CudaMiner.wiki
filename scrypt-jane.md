@@ -67,6 +67,7 @@ Christian
 places to trade:
 
 bter.com
+https://coinedup.com/OrderBook?market=VTC&base=BTC
 
 a GT640 with 4GB does 1.80 khash/s using K4x12, interactive: 0, tex-cache: 2D, single-alloc: 1
 
