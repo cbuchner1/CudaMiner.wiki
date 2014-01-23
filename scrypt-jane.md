@@ -77,3 +77,9 @@ NOTE: a gap value of 1 actually means no gap. ;-)  a gap value of 2 specifies th
 
 the more SMX your card has and the less memory there is, the more benefit you may see.. power consumption may also rise...  Users of 1GB and 2GB cards may finally see some better hash rates now.
 
+one of
+
+-L 2
+-L 3
+-L 4
+
