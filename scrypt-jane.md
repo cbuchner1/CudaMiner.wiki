@@ -85,3 +85,29 @@ one of
 -L 4
 
 a few versions of CudaMiner (along with instructions) for Mac OS X users:[mac builds](http://www.johnchapman.net/cudaminer/)
+
+
+
+Two new experimental kernels added to github - currently for Linux only. The Visual C++
+project has not yet been updated. You will want to run ./autogen.sh and configure after
+doing a git pull.
+
+"Z" code submission by nVidia for Compute 3.5 devices (GTX 780 etc...). Good for scrypt.
+"Y" code submission by nVidia, modified to run on Compute 3.0 devices also. Good for scrypt.
+
+I find that scrypt-jane still runs faster with the "X" (Fermi) and "K/T" (Kepler/Titan) kernels
+from the current github code.
+
+Test away... Especially the Z kernel is expected to rule. I haven't tested it yet in detail.
+Best config for "Z" is No. of SMX x 24, according to the engineer who wrote it.
+Best config for "Y" is (guessing) No. of SMX x 32   - or just autotune.
+
+The Z kernel is best run with -C 0 (it supports C 1 and C2, but that is mostly pointless).
+
+When you make kHash/s benchmarks compare with the best scrypt values achieved with the
+2013-12-18 release.
+
+I got 86 kHash/s on GTX 750M with the -C2 flag and -l Y4x32 in some quick tests, which
+might be slightly faster than what the 2013-12-18 release delivered.
+
+Christian
