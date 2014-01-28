@@ -1,3 +1,5 @@
+[spreadsheet of scrypt-jane coin's N-Factors](https://docs.google.com/spreadsheet/ccc?key=0Aj3vcsuY-JFNdC1ITWJrSG9VeWp6QXppbVgxcm0tbGc&usp=sharing#gid=0)
+
 cudaminer is not yet suitable for low Nfactor coins, as the Kekkac part is done on the CPU with unoptimized code
 
 for such coins cgminer for scrypt-jane will beat cudaminer.
