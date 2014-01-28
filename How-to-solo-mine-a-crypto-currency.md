@@ -7,6 +7,7 @@
 
 1. Start cudaminer:
     `cudaminer.exe -a scrypt:<N> -o http://localhost:<portnumber> -O <username>:<password> -i 0 -H 2` ... etc
+
     where <N> is say 2048 for the N-Factor
 
 Or using a conf file for your wallet, eg XYZ-COIN.conf:
