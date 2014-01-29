@@ -127,3 +127,8 @@ Yacoin: scrypt-jane:YAC       <--ChaCha, SHA-3,  currently Nfactor=14, N=32768
 
 alternatively scrypt-jane:14 works for Yacoin, scrypt-jane:8 works for MicroCoin.... but only at the moment.
 
+
+***
+Yacoin on GT640: K kernel or T kernel (T for compute 3.5 only).  Lookup gap 1 or 2. Don't go higher, the card doesn't have enough compute reserves. My GT 640 with 1GB RAM requires a lookup gap of 2, getting around 1.5-1.6 kHash/s. Your 2GB card might not need it. Best to try.
+
+X is for Fermi.
