@@ -18,13 +18,17 @@ cudaminer <wallet/pool parameters> <other tuning params> -l F -D
 Also, ignore the "launch config F does not validate" warning message--just wait for it to get a batch of work and it will begin the autotune run.
 
 # Tuning parameters
-* `-l L|F|K|T|X|Z` specify which kernel to use and its launch-config, must be uppercase:
+* `-l L|F|K|T|X|Z<launch-config>` specify which kernel to use and its launch-config, must be uppercase:
     * L - legacy
     * F - Fermi
     * K - Kepler
     * T - Titan
     * X - ? submitted by Nvidia
     * Z - ? submitted by Nvidia
+
+    Launch config is `MxN`, where M and N are numbers.
+    * M is usually best as a multiple of the number of SM units in the GPU
+    * The product of M x N is limited by number of SM units, warps, and/or available GPU memory. (cbuchner1: please clarify for us)
 * `-d n(,n...)` specify which device(s) to use, eg `-d 0,1,3` skips device 2
 * `-i 0|1(,0|1...)` specify interactive or not per device, eg `-i 1,0,0` means interactive on the first device in the `-d` list
 * `-H 0|1|2` specify where the sha-256 hash part is done:
