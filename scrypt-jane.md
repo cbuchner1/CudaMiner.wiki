@@ -113,3 +113,17 @@ I got 86 kHash/s on GTX 750M with the -C2 flag and -l Y4x32 in some quick tests,
 might be slightly faster than what the 2013-12-18 release delivered.
 
 Christian
+
+
+***
+
+VertCoin: scrypt:2048    <--- Salsa20/8, SHA-2 (SHA512)
+here N is specified directly, as there is no coin-specific logic yet to compute N as a function of time.
+
+scrypt-jane:2048 does not make any sense.  You're supposed to give an N-factor, not the N value.
+
+MicroCoin: scrypt-jane:MRC  <--- ChaCha, SHA-3 (Keccak) currently Nfactor=8, N=512
+Yacoin: scrypt-jane:YAC       <--ChaCha, SHA-3,  currently Nfactor=14, N=32768
+
+alternatively scrypt-jane:14 works for Yacoin, scrypt-jane:8 works for MicroCoin.... but only at the moment.
+
