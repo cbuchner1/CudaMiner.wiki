@@ -11,7 +11,7 @@ do:
 ```
 cudaminer <wallet/pool parameters> <other tuning params> -l auto -D
 ```
-
+or:
 ```
 cudaminer <wallet/pool parameters> <other tuning params> -l F -D
 ```
