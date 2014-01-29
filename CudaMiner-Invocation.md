@@ -3,7 +3,11 @@
 * for the `-l' argument, either put `auto` or only put the letter for the kernel but omit the `NxM` portion
 * add the `-D` argument so you can see the progress--otherwise you get a whole lot of nothing while waiting for it
 
-eg:
+eg, instead of:
+```
+cudaminer <wallet/pool parameters> <other tuning params> -l F1x16
+```
+do:
 ```
 cudaminer <wallet/pool parameters> <other tuning params> -l auto -D
 ```
