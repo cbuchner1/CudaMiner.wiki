@@ -15,6 +15,7 @@ or:
 ```
 cudaminer <wallet/pool parameters> <other tuning params> -l F -D
 ```
+Also, ignore the "launch config F does not validate" warning message--just wait for it to get a batch of work and it will begin the autotune run.
 
 # Tuning parameters
 * `-l L|F|K|T|X|Z` specify which kernel to use and its launch-config, must be uppercase:
