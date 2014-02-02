@@ -24,6 +24,7 @@ Also, ignore the "launch config F does not validate" warning message--just wait 
     * K - Kepler
     * T - Titan
     * X - ? submitted by Nvidia
+    * Y - ? submitted by Nvidia
     * Z - ? submitted by Nvidia
 
     Launch config is `MxN`, where M and N are numbers.
