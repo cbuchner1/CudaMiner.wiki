@@ -132,3 +132,28 @@ alternatively scrypt-jane:14 works for Yacoin, scrypt-jane:8 works for MicroCoin
 Yacoin on GT640: K kernel or T kernel (T for compute 3.5 only).  Lookup gap 1 or 2. Don't go higher, the card doesn't have enough compute reserves. My GT 640 with 1GB RAM requires a lookup gap of 2, getting around 1.5-1.6 kHash/s. Your 2GB card might not need it. Best to try.
 
 X is for Fermi.
+
+
+***
+
+	
+	
+Re: [ANN] cudaMiner - a new litecoin mining application [Windows/Linux]
+February 01, 2014, 12:59:59 PM
+	
+ #3446
+Quote from: djm34 on February 01, 2014, 11:38:54 AM
+Anybody interested in UltraCoin ?
+A new script-jane coin which should launch today.
+Do I need to do any modification to mine it or cudaminer will detect itself the Nfactor (should be one though... )
+
+if you know starttime, min and max nfactor, use
+
+--algo=scrypt-jane:starttime,Nfmin,Nfmax
+
+This works for all new scrypt-jane coins if the coin creators only modified the above constants in the wallet's sourcecode.
+
+Note that cudaminer currently has problems with Nfactor changes during mining. So you will have
+to restart cudaminer when that happens.
+
+NOTE: at extremely low Nfactors, cuda is a bit inefficient. I noticed this with MRC at N=256 (Nfactor 7). Too many memory transfers over PCI express. Keccak hashing on the GPU still not quite as fast as I would like it to be.
