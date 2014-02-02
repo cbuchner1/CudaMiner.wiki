@@ -11,6 +11,8 @@ for compute 3.0 devices
 for compute 3.5 devices
 good for higher N-factor scrypt-jane like YACoin
 
+# Y - Nvidia contributed
+
 # Z - Nvidia contributed
 requires compute 3.5
 
