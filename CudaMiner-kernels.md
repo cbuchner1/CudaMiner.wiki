@@ -50,4 +50,13 @@ The Z kernel is good for low N factor only. (scrypt-jane)
 
 (cbuchner1)
 
+> This is due to the new Titan kernel that the Nvidia engineer submitted. S/He stated that the best config for it will be SMX x 24. This is why this setting is preferred.
+> 780    -l T12x24
+> Titan  -l T14x24
+> 780Ti  -l T15x24
+
+> Please try all -H -C and -m settings before you write the changes off. This is KEY with this release.
+
+(from Morgahl)
+
 TODO
