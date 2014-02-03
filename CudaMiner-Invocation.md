@@ -49,4 +49,8 @@ Also, ignore the "launch config F does not validate" warning message--just wait 
     * a coin's symbol in all caps, eg: `-a scrypt-jane:YAC`, from which it will lookup the current N-factor
         (I don't know if it has any way of knowing if the work it's doing will be for the same coin as you specify)
 
+# Notes
+The `-m 1` flag tells cudaminer to allocate all of its GPU memory in one big chunk. Whether this works depends a lot on your particular computer's main (CPU) memory size because of some peculiarities of the WDDM driver model for graphics.
+
+You can also leave away the `-m 1` and try again.
 
