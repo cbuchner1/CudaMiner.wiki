@@ -24,4 +24,12 @@ device is capable of running any read access through the texture cache...
 
 The Z kernel is good for low N factor only. (scrypt-jane)
 
+> I used
+> 
+> cudaminer.exe -q -H 2 --algo=scrypt-jane:MRC -d gtx780 -l Z24x24 -i 0 -o stratum+tcp://mrc.easy-mining.net:3361 -O youwish:youknew
+> 
+> I think -H 0 or -H 1 was screwing you over. Keccak on CPU is too slow for low N factor coins like MRC.
+
+(cbuchner1)
+
 TODO
