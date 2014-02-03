@@ -3,10 +3,10 @@
 | L | Legacy | >= 1.2? | yes | ? | deprecated, will be removed soon |
 | F | Fermi  | >= 2.0 | yes | yes | |
 | K | Kepler | >= 3.0 | yes | yes | |
-| T | Titan  | >= 3.5 | yes | yes | not good with low N-factor scrypt-jane coins |
+| T | Titan  | >= 3.5 | yes | yes | only good with high N-factor scrypt-jane coins |
 | X | Fermi  | | | |
 | Y | Kepler | | | |
-| Z | Titan  | | | |
+| Z | Titan  | | | only good with low N-factor scrypt-jane joins |
 
 # L - Legacy
 for compute >=1.2? devices
