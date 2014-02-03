@@ -14,8 +14,8 @@ As of the 2014.02.02 release
 | S b x w | removed | |
 | L b x w | removed | use F kernel instead |
 | F b x w | F b x w | no change |
-| K b x w | k 4b x w | must quadruple blocks |
-| T b x w | t 4b x w | must quadruple blocks |
+| K b x w | k 4b x w | must quadruple block parameter |
+| T b x w | t 4b x w | must quadruple block parameter |
 | X b x w | f b x w | |
 | Y b x w | K b x w | |
 | Z b x w | T b x w | |
