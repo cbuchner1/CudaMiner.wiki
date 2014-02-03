@@ -7,7 +7,7 @@ As of the 2014.02.02 release
 | t |   | Titan  | >= 3.5 | yes | yes | ? | high N-factor scrypt-jane, was T |
 | F | X | Fermi  | >= 2.0 | yes | yes | ? | low N-factor scrypt-jane |
 | K | Y | Kepler | >= 3.0 | yes | yes | ? | low N-factor scrypt-jane |
-| T | Z | Titan  | >= 3.5 | yes | yes | ? | low N-factor scrypt-jane |
+| T | Z | Titan  | >= 3.5 | yes | yes | ? | low N-factor scrypt-jane, max is x24 |
 
 # autotune
 By default autotune will use the lower case kernels for scrypt-jane with high N-factor.
