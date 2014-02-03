@@ -2,12 +2,12 @@ As of the 2014.02.02 release
 
 | Kernel | Alias | GPU Family | Compute Capability | scrypt | scrypt-jane | Supports lookup-gap? | Notes |
 | ------ | ----- | ---------- | ------------------ |:------:|:-----------:| ---------------------| ----- |
-| f |   | Fermi  | >= 2.0 | yes | yes | ? | high N-factor scrypt-jane, was F |
-| k |   | Kepler | >= 3.0 | yes | yes | ? | high N-factor scrypt-jane, was K |
-| t |   | Titan  | >= 3.5 | yes | yes | ? | high N-factor scrypt-jane, was T |
-| F | X | Fermi  | >= 2.0 | yes | yes | ? | low N-factor scrypt-jane |
-| K | Y | Kepler | >= 3.0 | yes | yes | ? | low N-factor scrypt-jane |
-| T | Z | Titan  | >= 3.5 | yes | yes | ? | low N-factor scrypt-jane, max is x24 |
+| f |   | Fermi  | >= 2.0 | yes | yes, high N-factor | ? | was F |
+| k |   | Kepler | >= 3.0 | yes | yes, high N-factor | ? | was K |
+| t |   | Titan  | >= 3.5 | yes | yes, high N-factor | ? | was T |
+| F | X | Fermi  | >= 2.0 | yes | yes, low N-factor | ? | |
+| K | Y | Kepler | >= 3.0 | yes | yes, low N-factor | ? | |
+| T | Z | Titan  | >= 3.5 | yes | yes, low N-factor | ? | max is x24 |
 
 # autotune
 By default autotune will use the lower case kernels for scrypt-jane with high N-factor.
