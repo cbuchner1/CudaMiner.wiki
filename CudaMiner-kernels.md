@@ -1,23 +1,21 @@
-| Kernel | GPU Family | Compute Capability | scrypt | scrypt-jane | Notes |
-| ------ | ---------- | ------------------ |:------:|:-----------:| ---- |
-| L | Legacy | >= 1.2? | yes | ? | deprecated, will be removed soon |
-| F | Fermi  | >= 2.0 | yes | yes | |
-| K | Kepler | >= 3.0 | yes | yes | |
-| T | Titan  | >= 3.5 | yes | yes | only good with high N-factor scrypt-jane coins |
-| X | Fermi  | | | | |
-| Y | Kepler | | | | |
-| Z | Titan  | | | | only good with low N-factor scrypt-jane joins |
+As of the 2014.02.02 release
 
-# L - Legacy
-for compute >=1.2? devices
+| Kernel | Alias | GPU Family | Compute Capability | scrypt | scrypt-jane | Notes |
+| ------ | ----- | ---------- | ------------------ |:------:|:-----------:| ---- |
+| f |   | Fermi  | >= 2.0 | no | yes | high N-factor scrypt-jane |
+| k |   | Kepler | >= 3.0 | no | yes | high N-factor scrypt-jane |
+| t |   | Titan  | >= 3.5 | no | yes | high N-factor scrypt-jane |
+| F | X | Fermi  | >= 2.0 | yes | yes | low N-factor scrypt-jane |
+| K | Y | Kepler | >= 3.0 | yes | yes | low N-factor scrypt-jane |
+| T | Z | Titan  | >= 3.5 | yes | yes | low N-factor scrypt-jane |
 
-# F - Fermi
+# f|F - Fermi
 for compute 2.0/2.1? devices
 
-# K - Kepler
+# k|K - Kepler
 for compute 3.0 devices
 
-# T - Titan
+# t|T - Titan
 for compute 3.5 devices
 good for higher N-factor scrypt-jane like YACoin
 
