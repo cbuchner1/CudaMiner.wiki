@@ -1,4 +1,4 @@
-# Xubuntu
+# Ubuntu/Xubuntu
 
 [Helium3's post with a guide for Xubuntu](https://bitcointalk.org/index.php?topic=167229.msg4851518#msg4851518)
 
