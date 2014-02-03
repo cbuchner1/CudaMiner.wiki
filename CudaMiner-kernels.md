@@ -22,10 +22,13 @@ good for higher N-factor scrypt-jane like YACoin
 # X -Nvidia contributed
 For Fermi
 
-# Y - Nvidia contributed
+# T (was Y) - Nvidia contributed
+high-register count kernel for low N-factor scrypt-jane coins
 
-# Z - Nvidia contributed
+# K (was Z) - Nvidia contributed
 requires compute 3.5
+
+high-register count kernel for low N-factor scrypt-jane coins
 
 Strictly speaking the Z kernel shouldn't need support for any -C flags, as a Compute 3.5
 device is capable of running any read access through the texture cache...
