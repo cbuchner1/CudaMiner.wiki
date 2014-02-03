@@ -1,6 +1,6 @@
 | Kernel | GPU Family | Compute Capability | scrypt | scrypt-jane | Notes |
 | ------ | ---------- | ------------------ |:------:|:-----------:| ---- |
-| L | Legacy | >= 1.2? | yes | ? | deprecated |
+| L | Legacy | >= 1.2? | yes | ? | deprecated, will be removed soon |
 | F | Fermi  | >= 2.0 | yes | yes | |
 | K | Kepler | >= 3.0 | yes | yes | |
 | T | Titan  | >= 3.5 | yes | yes | not good with low N-factor scrypt-jane coins |
