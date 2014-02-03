@@ -50,5 +50,6 @@ make clean
 ./autogen.sh
 ./configure --with-cuda=/opt/cuda
 make -j8 # assuming you have 8 core cpu
+```
 
 # Windows: TODO
