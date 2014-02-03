@@ -146,4 +146,6 @@ make clean
 make -j8 # assuming you have 8 core cpu
 ```
 
+# Linux: BAMT - TODO, any takers?
+
 # Windows: TODO
