@@ -1,8 +1,8 @@
-# Ubuntu/Xubuntu
+# Linux: Ubuntu/Xubuntu
 
 [Helium3's post with a guide for Xubuntu](https://bitcointalk.org/index.php?topic=167229.msg4851518#msg4851518)
 
-# Gentoo
+# Linux: Gentoo
 
 1. set your system to use gcc 4.6:
 
@@ -50,3 +50,5 @@ make clean
 ./autogen.sh
 ./configure --with-cuda=/opt/cuda
 make -j8 # assuming you have 8 core cpu
+
+# Windows: TODO
