@@ -1,5 +1,5 @@
 | Kernel | GPU Family | Compute Capability | scrypt | scrypt-jane | Notes |
-| ---- | ---- | ---- | ---- | ---- | ---- |
+| ------ | ---------- | ------------------ |:------:|:-----------:| ---- |
 | L | Legacy | >= 1.2? | yes | ? | deprecated |
 | F | Fermi  | >= 2.0 | yes | yes | |
 | K | Kepler | >= 3.0 | yes | yes | |
