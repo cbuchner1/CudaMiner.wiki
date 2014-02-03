@@ -3,8 +3,8 @@ As of the 2014.02.02 release
 | Kernel | Alias | GPU Family | Compute Capability | scrypt | scrypt-jane | Supports lookup-gap? | Notes |
 | ------ | ----- | ---------- | ------------------ |:------:|:-----------:| ---------------------| ----- |
 | f | X | Fermi  | >= 2.0 | yes | yes, high N-factor | ? | |
-| k |   | Kepler | >= 3.0 | yes | yes, high N-factor | ? | was K |
-| t |   | Titan  | >= 3.5 | yes | yes, high N-factor | ? | was T |
+| k |   | Kepler | >= 3.0 | yes | yes, high N-factor | ? | was K <2014.02.02 release |
+| t |   | Titan  | >= 3.5 | yes | yes, high N-factor | ? | was T <2014.02.02 release |
 | F |   | Fermi  | >= 2.0 | yes | yes, low N-factor | ? | |
 | K | Y | Kepler | >= 3.0 | yes | yes, low N-factor | ? | |
 | T | Z | Titan  | >= 3.5 | yes | yes, low N-factor | ? | max is x24 |
