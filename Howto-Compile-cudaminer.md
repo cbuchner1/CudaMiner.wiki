@@ -49,6 +49,7 @@ make -j8 # assuming you have 8 core cpu
 
     ```
 make clean
+# optional--build a specific version, eg a release--do: git checkout <tagname|sha>
 ./autogen.sh
 ./configure --with-cuda=/opt/cuda
 make -j8 # assuming you have 8 core cpu
