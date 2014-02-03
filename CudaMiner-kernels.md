@@ -2,7 +2,7 @@ As of the 2014.02.02 release
 
 | Kernel | Alias | GPU Family | Compute Capability | scrypt | scrypt-jane | Supports lookup-gap? | Notes |
 | ------ | ----- | ---------- | ------------------ |:------:|:-----------:| ---------------------| ----- |
-| f |   | Fermi  | >= 2.0 | yes | yes, high N-factor | ? | was F |
+| f |   | Fermi  | >= 2.0 | yes | yes, high N-factor | ? | |
 | k |   | Kepler | >= 3.0 | yes | yes, high N-factor | ? | was K |
 | t |   | Titan  | >= 3.5 | yes | yes, high N-factor | ? | was T |
 | F | X | Fermi  | >= 2.0 | yes | yes, low N-factor | ? | |
@@ -24,8 +24,8 @@ for compute 3.0 devices
 for compute 3.5 devices
 good for higher N-factor scrypt-jane like YACoin
 
-# F (was X) -Nvidia contributed
-For Fermi
+# f - Fermi - ported from David Andersen's code
+for compute 2.0/2.1? devices
 
 # K (was Y) - Nvidia contributed
 high-register count kernel for low N-factor scrypt-jane coins
