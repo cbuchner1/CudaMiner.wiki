@@ -21,13 +21,14 @@
     `git clone https://github.com/cbuchner1/CudaMiner.git`
 
 1. compile it:
-
-```
+    ```
 cd CudaMiner
+# optional--build a specific version, eg a release--do: git checkout <tagname|sha>
 ./autogen.sh
 ./configure --with-cuda=/opt/cuda
 make -j8 # assuming you have 8 core cpu
 ```
+
 ### to update
 
 1. clear your local sandbox:
@@ -45,7 +46,8 @@ make -j8 # assuming you have 8 core cpu
     `cp cudaminer cudaminer.bak`
 
 1. recompile:
-```
+
+    ```
 make clean
 ./autogen.sh
 ./configure --with-cuda=/opt/cuda
