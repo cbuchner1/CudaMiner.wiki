@@ -36,10 +36,10 @@ make -j8 # assuming you have 8 core cpu
     `git checkout .`
 
 1. update your repo:
-
-    `git fetch`
-
-    `git merge origin/master`
+    ```
+git fetch
+# if you built a specific version earlier, first go back to master before merging with: git checkout master
+git merge origin/master
 
 1. save your previous binary (you can always rebuild it if you know git :) )
 
