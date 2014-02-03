@@ -28,3 +28,25 @@ cd CudaMiner
 ./configure --with-cuda=/opt/cuda
 make -j8 # assuming you have 8 core cpu
 ```
+### to update
+
+1. clear your local sandbox:
+
+    `git checkout .`
+
+1. update your repo:
+
+    `git fetch`
+
+    `git merge origin/master`
+
+1. save your previous binary (you can always rebuild it if you know git :) )
+
+    `cp cudaminer cudaminer.bak`
+
+1. recompile:
+```
+make clean
+./autogen.sh
+./configure --with-cuda=/opt/cuda
+make -j8 # assuming you have 8 core cpu
