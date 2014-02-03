@@ -9,6 +9,11 @@ As of the 2014.02.02 release
 | K | Y | Kepler | >= 3.0 | yes | yes | low N-factor scrypt-jane |
 | T | Z | Titan  | >= 3.5 | yes | yes | low N-factor scrypt-jane |
 
+# autotune
+By default autotune will use the lower case kernels for scrypt-jane with high N-factor.
+However the threshold may not be chosen optimally. So please experiment and override
+the autotune to find which one is actually better.
+
 # f|F - Fermi
 for compute 2.0/2.1? devices
 
