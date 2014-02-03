@@ -24,7 +24,7 @@ for compute 3.0 devices
 for compute 3.5 devices
 good for higher N-factor scrypt-jane like YACoin
 
-# X -Nvidia contributed
+# F (was X) -Nvidia contributed
 For Fermi
 
 # K (was Y) - Nvidia contributed
