@@ -24,8 +24,8 @@ Also, ignore the "launch config F does not validate" warning message--just wait 
     * t,T - Titan
 
     case selects different kernels:
-    * lower case is for low N-factor scrypt-jane, the original cudaminer kernels, previously named F, K, and T
-    * upper case is for high N-factor scrypt-jane, the nVidia-submitted kernels, previously named X, Y, and Z
+    * lower case is for high N-factor scrypt-jane, the original cudaminer kernels, previously named F, K, and T
+    * upper case is for low N-factor scrypt-jane, the nVidia-submitted kernels, previously named X, Y, and Z
 
     Launch config is `MxN`, where M and N are numbers.
     * M is usually best as a multiple of the number of SM units in the GPU
