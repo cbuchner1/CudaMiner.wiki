@@ -9,6 +9,19 @@ As of the 2014.02.02 release
 | K | Y | Kepler | >= 3.0 | yes | yes, low N-factor | ? | |
 | T | Z | Titan  | >= 3.5 | yes | yes, low N-factor | ? | max is x24 |
 
+| < 2014.02.02 release | >= 2014.02.02 | notes |
+| -------------------- | ------------- | ----- |
+| S b x w | removed | |
+| L b x w | removed | use F kernel instead |
+| F b x w | F b x w | no change |
+| K b x w | k 4b x w | must quadruple blocks |
+| T b x w | t 4b x w | must quadruple blocks |
+| X b x w | f b x w | |
+| Y b x w | K b x w | |
+| Z b x w | T b x w | |
+
+
+
 # autotune
 By default autotune will use the lower case kernels for scrypt-jane with high N-factor.
 However the threshold may not be chosen optimally. So please experiment and override
