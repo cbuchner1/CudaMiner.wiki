@@ -74,3 +74,6 @@ The Z kernel is good for low N factor only. (scrypt-jane)
 (from Morgahl)
 
 TODO
+
+
+[Post from cbuchner1 w/info on Keccak](https://bitcointalk.org/index.php?topic=167229.msg4964261#msg4964261)
