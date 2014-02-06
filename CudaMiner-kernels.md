@@ -1,13 +1,13 @@
 As of the 2014.02.02 release
 
-| Kernel | Alias | GPU Family | Compute Capability | scrypt | scrypt-jane | Supports lookup-gap? | Notes |
-| ------ | ----- | ---------- | ------------------ |:------:|:-----------:| ---------------------| ----- |
-| f | X | Fermi  | >= 2.0 | yes | yes, high N-factor | ? | |
-| k |   | Kepler | >= 3.0 | yes | yes, high N-factor | ? | was K <2014.02.02 release |
-| t |   | Titan  | >= 3.5 | yes | yes, high N-factor | ? | was T <2014.02.02 release |
-| F |   | Fermi  | >= 2.0 | yes | yes, low N-factor | ? | |
-| K | Y | Kepler | >= 3.0 | yes | yes, low N-factor | ? | |
-| T | Z | Titan  | >= 3.5 | yes | yes, low N-factor | ? | max is x24 |
+| Kernel | Alias | GPU Family | Compute Capability | registers | scrypt | scrypt-jane | Supports lookup-gap? | Notes |
+| ------ | ----- | ---------- | ------------------ | --------- |:------:|:-----------:| ---------------------| ----- |
+| f | X | Fermi  | >= 1.0 | 32 | no  | yes, high N-factor | ? | |
+| k |   | Kepler | >= 3.0 | 32 | no  | yes, high N-factor | ? | was K <2014.02.02 release |
+| t |   | Titan  | >= 3.5 | 32 | no  | yes, high N-factor | ? | was T <2014.02.02 release |
+| F | L | Fermi  | >= 1.0 | 64 | yes | yes, low N-factor | ? | |
+| K | Y | Kepler | >= 3.0 | 63 | yes | yes, low N-factor | ? | |
+| T | Z | Titan  | >= 3.5 | 80 | yes| yes, low N-factor | ? | max is x24 |
 
 | < 2014.02.02 release | >= 2014.02.02 | notes |
 | -------------------- | ------------- | ----- |
@@ -20,6 +20,7 @@ As of the 2014.02.02 release
 | Y b x w | K b x w | |
 | Z b x w | T b x w | |
 
+See [this helpful post with more info](https://bitcointalk.org/index.php?topic=167229.msg4953208#msg4953208)
 
 
 # autotune
